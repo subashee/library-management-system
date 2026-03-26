@@ -1,0 +1,32 @@
+<link rel="stylesheet" href="/static/style.css">
+
+<div class="container">
+
+<div class="navbar">
+<a href="/dashboard"><button>🏠 Home</button></a>
+<a href="/add_page"><button>➕ Add</button></a>
+</div>
+
+<h2>Select Book</h2>
+
+<form method="POST" action="/issue">
+
+<table>
+<tr><th>Select</th><th>Name</th><th>Author</th></tr>
+
+{% for b in books %}
+{% if b.status=="available" %}
+<tr>
+<td><input type="radio" name="book" value="{{b.id}}" required></td>
+<td>{{b.name}}</td>
+<td>{{b.author}}</td>
+</tr>
+{% endif %}
+{% endfor %}
+
+</table>
+
+<button>Issue</button>
+</form>
+
+</div>

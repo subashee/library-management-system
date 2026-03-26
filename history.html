@@ -1,0 +1,25 @@
+<link rel="stylesheet" href="/static/style.css">
+
+<div class="container">
+
+<div class="navbar">
+<a href="/dashboard"><button>🏠 Home</button></a>
+</div>
+
+<h2>History</h2>
+
+<table>
+<tr><th>Name</th><th>Status</th><th>Issue</th><th>Return</th></tr>
+
+{% for b in books %}
+<tr>
+<td>{{b.name}}</td>
+<td>{{b.status}}</td>
+<td>{{b.issue}}</td>
+<td>{{b.return}}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</div>

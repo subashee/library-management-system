@@ -1,0 +1,14 @@
+<link rel="stylesheet" href="/static/style.css">
+<div class="container">
+<h2>Available Books</h2>
+
+<table>
+{% for b in books %}
+<tr>
+<td>{{b[1]}}</td>
+<td>{{b[2]}}</td>
+</tr>
+{% endfor %}
+</table>
+
+</div>
